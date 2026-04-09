@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Net.Http;
 using System.Threading.Tasks;
 using Newtonsoft.Json.Linq;
+using StatisticsLOL.Migration;
 
 namespace StatisticsLOL
 {
@@ -18,6 +19,7 @@ namespace StatisticsLOL
             // see https://aka.ms/applicationconfiguration.
             ApplicationConfiguration.Initialize();
             Application.Run(new Form1());
+            DatabaseInitializer.Initialize();
         }
     }
 }
